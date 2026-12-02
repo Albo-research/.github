@@ -1,4 +1,3 @@
-<p><img src="https://raw.githubusercontent.com/Albo-research/.github/main/brand/albo-avatar-grid.png" width="96" alt="Albo"></p>
 
 # Albo AI Research Lab
 
