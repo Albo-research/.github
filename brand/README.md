@@ -4,7 +4,9 @@ Open `index.html` in a browser to see the logo in use.
 
 | File | Use |
 | --- | --- |
-| `albo-avatar-light.png` | Avatar: navy AL on white, 1024 px. The main logo. |
+| `albo-avatar-grid.png` | Avatar: navy AL on graph paper, 1024 px. The main logo. |
+| `albo-avatar-grid.svg` | The same as a rounded tile |
+| `albo-avatar-light.png` | Navy AL on plain white, 1024 px |
 | `albo-avatar-light.svg` | The same as a rounded tile |
 | `albo-avatar-square.svg` | The same on a full white square, for places that round the corners themselves |
 | `albo-avatar.svg` | White AL on a navy tile, for dark backgrounds |
