@@ -15,3 +15,7 @@ Build models that understand space and dimension, and make what they learn visib
 - **Generative design.** Models that propose spaces and structures, checked against real-world constraints.
 
 
+
+---
+
+*Founded by Vicky Sharma, so every idea can be seen in three dimensions before it is built.*
