@@ -1,4 +1,3 @@
-# Albo AI Research Lab
 
 *Seeing in more dimensions.*
 
