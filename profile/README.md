@@ -1,3 +1,5 @@
+<p><img src="brand/albo-avatar-light.png" width="96" alt="Albo"></p>
+
 # Albo AI Research Lab
 
 **Spatial intelligence for the built environment.**
