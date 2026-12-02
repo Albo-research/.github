@@ -9,13 +9,13 @@ Build models that understand space and dimension, and make what they learn visib
 
 ## Research
 
-- **Spatial intelligence.** Models that reason about layout, geometry and 3D structure.
+- **Spatial intelligence.** Models that reason about geometry and 3D structure.
 - **Dimensional representation.** Compact representations of high-dimensional data.
 - **Visualization.** Tools to look inside latent spaces and see how a model reasons.
-- **Generative design.** Models that propose spaces and structures, checked against real-world constraints.
+- **Generative geometry.** Models that create shape and structure, checked against real-world constraints.
 
 
 
 ---
 
-*Founded by Vicky Sharma, so every idea can be seen in three dimensions before it is built.*
+*Founded by Vicky Sharma to explore the geometry of intelligence.*
