@@ -1,4 +1,4 @@
-# Albo AI Research
+# Albo AI Research Lab
 
 **Spatial intelligence for the built environment.**
 
