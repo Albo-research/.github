@@ -17,5 +17,3 @@ Build models that understand space and dimension, and make what they learn visib
 
 
 ---
-
-*Founded by Vicky Sharma to explore the geometry of intelligence.*
